@@ -1,0 +1,45 @@
+
+:root{ --bg:#0b0f17; --bg-alt:#0f1521; --text:#d9e1ee; --muted:#98a4b7; --accent:#7aa2ff; --primary:#59f; --card:#121a29; --border:#1e2a40; --shadow:0 10px 30px rgba(0,0,0,.35)}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:radial-gradient(1200px 600px at 80% -20%, rgba(90,120,255,.18), transparent),radial-gradient(800px 400px at -10% 10%, rgba(120,200,255,.12), transparent), var(--bg)}
+img{max-width:100%;display:block} .container{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+.nav{position:sticky;top:0;backdrop-filter:blur(10px);background:rgba(11,15,23,.6);border-bottom:1px solid var(--border);z-index:50}
+.nav__inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{color:#fff;text-decoration:none;font-weight:700;border:1px solid var(--border);padding:.35rem .55rem;border-radius:8px;letter-spacing:.5px}
+.nav nav a{color:var(--text);text-decoration:none;margin-left:1rem;font-size:.95rem}
+.nav nav a.btn{margin-left:1.25rem}
+.hero{min-height:76vh;display:grid;place-items:center}
+.hero__inner{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center}
+.kicker{color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:.8rem}
+.hero h1{font-size:2.4rem;line-height:1.15;margin:.25rem 0 1rem}
+.accent{color:var(--accent)} .lead{color:#c7d3e6;font-size:1.05rem}
+.cta{margin-top:1.25rem;display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{border:1px solid var(--border);color:var(--text);text-decoration:none;padding:.65rem 1rem;border-radius:10px;display:inline-flex;align-items:center;gap:.5rem;transition:all .2s ease;box-shadow:var(--shadow)}
+.btn--primary{background:linear-gradient(135deg,#5a7bff,#59f);border-color:transparent}
+.btn--primary:hover{filter:brightness(1.08) saturate(1.05) drop-shadow(0 10px 24px rgba(90,120,255,.35))}
+.btn--ghost{background:transparent} .btn--sm{padding:.5rem .75rem;font-size:.9rem}
+.hero__art{position:relative;height:360px}
+.orb{position:absolute;border-radius:999px;filter:blur(24px);opacity:.8}
+.orb--1{width:220px;height:220px;background:#5a7bff55;top:40px;left:20%}
+.orb--2{width:160px;height:160px;background:#52ffe055;bottom:40px;right:5%}
+.grid{position:absolute;inset:0;background:linear-gradient(transparent 95%, #1f2b46 95%),linear-gradient(90deg, transparent 95%, #1f2b46 95%);background-size:28px 28px;opacity:.25}
+.section{padding:72px 0} .section--alt{background:var(--bg-alt)} .section h2{font-size:1.8rem;margin:0 0 1rem}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1rem}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.project-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.project-card__body{padding:1rem} .project-card__links{display:flex;gap:.5rem;margin-top:.5rem}
+.stack{color:var(--muted);font-size:.95rem}
+.timeline .item{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1rem;margin-bottom:1rem}
+.meta{color:var(--muted);font-size:.95rem}
+.edu{line-height:1.9}
+.contact{display:grid;grid-template-columns:1.1fr 1fr;gap:1.25rem;align-items:start}
+.form label{display:grid;gap:.35rem;font-size:.95rem}
+.form input,.form textarea{background:#0a111d;border:1px solid var(--border);border-radius:10px;padding:.7rem .8rem;color:var(--text)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.form-status{margin-top:.5rem;color:#9fd29f}
+.footer{border-top:1px solid var(--border);background:#0a101a;padding:28px 0;margin-top:40px}
+.footer__inner{display:flex;align-items:center;justify-content:space-between}
+.to-top{color:var(--text);text-decoration:none;border:1px solid var(--border);padding:.35rem .55rem;border-radius:8px}
+@media (max-width:960px){.hero__inner{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.contact{grid-template-columns:1fr}}
+@media (max-width:560px){.grid-2{grid-template-columns:1fr}.hero h1{font-size:2rem}}

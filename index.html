@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Armando Mestra Alean | Desarrollador Web Junior</title>
+  <meta name="description" content="Portafolio de Armando Mestra Alean, desarrollador de software junior con enfoque en web, Laravel, JavaScript y MySQL." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="logo">AM</a>
+      <nav>
+        <a href="#about">Sobre mí</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#experience">Experiencia</a>
+        <a href="#education">Educación</a>
+        <a href="#contact" class="btn btn--primary">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="kicker">Desarrollador de Software Junior</p>
+        <h1>Hola, soy <span class="accent">Armando Mestra Alean</span>.</h1>
+        <p class="lead">Construyo interfaces web limpias y funcionales con <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>PHP/Laravel</strong> y <strong>MySQL</strong>. Me interesa el código claro, la seguridad básica y el aprendizaje continuo.</p>
+        <div class="cta">
+          <a href="#projects" class="btn btn--primary">Ver proyectos</a>
+          <a href="#contact" class="btn btn--ghost">Contáctame</a>
+        </div>
+        <div class="socials">
+          <a id="github-link" href="#" aria-label="GitHub" rel="noopener" target="_blank">GitHub</a>
+          <a id="linkedin-link" href="#" aria-label="LinkedIn" rel="noopener" target="_blank">LinkedIn</a>
+          <a id="cv-link" href="#" aria-label="Descargar HV" download>Descargar HV</a>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="grid"></div>
+      </div>
+    </div>
+  </main>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy aprendiz de <strong>Desarrollo de Software</strong> (SENA) con experiencia en programación web, bases de datos y metodologías ágiles. Trabajo con
+        <strong>HTML</strong>, <strong>CSS</strong>, <strong>Bootstrap</strong>, <strong>JavaScript</strong>, <strong>PHP</strong> (XAMPP), <strong>Laravel</strong>, <strong>Java (NetBeans)</strong>, <strong>C++</strong> y <strong>MySQL</strong>. Me gustan las interfaces claras, el código mantenible y construir proyectos que resuelvan problemas reales.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="section section--alt">
+    <div class="container">
+      <h2>Habilidades</h2>
+      <div class="skills">
+        <div class="card">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML5, CSS3, Bootstrap</li>
+            <li>JavaScript (DOM, eventos, módulos)</li>
+            <li>Diseño responsivo y accesibilidad</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Backend</h3>
+          <ul>
+            <li>PHP, Laravel (básico)</li>
+            <li>Java (NetBeans)</li>
+            <li>C++ (lógica y estructuras básicas)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Bases de datos</h3>
+          <ul>
+            <li>MySQL (modelado, consultas, joins)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Otros</h3>
+          <ul>
+            <li>Linux (Fedora), Windows</li>
+            <li>Ciberseguridad básica (Cisco Networking Academy)</li>
+            <li>Mantenimiento de equipos, Ofimática</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Proyectos</h2>
+      <div class="projects">
+        <article class="project-card">
+          <img src="assets/img/proyecto-laravel.png" alt="Plataforma de talleres en Laravel" />
+          <div class="project-card__body">
+            <h3>Plataforma de talleres (Laravel)</h3>
+            <p>CRUD de talleres con rutas, controladores, migraciones y autenticación básica.</p>
+            <p class="stack">Laravel · PHP · MySQL · Blade · Bootstrap</p>
+            <div class="project-card__links">
+              <a class="btn btn--sm" href="#" target="_blank" rel="noopener">Código</a>
+              <a class="btn btn--sm btn--ghost" href="#" target="_blank" rel="noopener">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/img/proyecto-calculadora.png" alt="Calculadora web" />
+          <div class="project-card__body">
+            <h3>Calculadora Web</h3>
+            <p>Aplicación web con operaciones básicas y teclado, diseño responsive.</p>
+            <p class="stack">HTML · CSS · JavaScript</p>
+            <div class="project-card__links">
+              <a class="btn btn--sm" href="#" target="_blank" rel="noopener">Código</a>
+              <a class="btn btn--sm btn--ghost" href="#" target="_blank" rel="noopener">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/img/proyecto-cpp.png" alt="Crucigrama en C++" />
+          <div class="project-card__body">
+            <h3>Crucigrama en C++</h3>
+            <p>Juego tipo crucigrama con validación de palabras y control de flujo.</p>
+            <p class="stack">C++</p>
+            <div class="project-card__links">
+              <a class="btn btn--sm" href="#" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/img/proyecto-responsive.png" alt="Interfaces responsivas" />
+          <div class="project-card__body">
+            <h3>Interfaces responsivas</h3>
+            <p>Vistas modernas con Bootstrap/CSS puro adaptables a diferentes dispositivos.</p>
+            <p class="stack">Bootstrap · CSS</p>
+            <div class="project-card__links">
+              <a class="btn btn--sm" href="#" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section section--alt">
+    <div class="container">
+      <h2>Experiencia</h2>
+      <div class="timeline">
+        <div class="item">
+          <h3>Aprendiz de Desarrollo de Software – Masivian S.A.S.</h3>
+          <span class="meta">Enero 2024 – Actualidad · Turbo, Antioquia</span>
+          <ul>
+            <li>Apoyo en desarrollo, documentación y pruebas funcionales.</li>
+            <li>Trabajo con metodologías ágiles y herramientas colaborativas.</li>
+            <li>Fortalecimiento de conocimientos técnicos en entornos reales.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="container">
+      <h2>Educación</h2>
+      <ul class="edu">
+        <li>
+          <strong>SENA</strong> – Tecnólogo en Análisis y Desarrollo de Software (2024 – Actualidad)
+        </li>
+        <li>
+          <strong>Cisco Networking Academy</strong> – Fundamentos de Ciberseguridad (2024 – Actualidad)
+        </li>
+        <li>
+          <strong>Institución Educativa Currulao</strong> – Bachiller Académico (2023)
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section section--alt">
+    <div class="container">
+      <h2>Contacto</h2>
+      <div class="contact">
+        <p>
+          ¿Hablamos? Puedes escribirme a <a href="mailto:aleanarmando8@gmail.com">aleanarmando8@gmail.com</a> o por WhatsApp al <a href="https://wa.me/573104736784" target="_blank" rel="noopener">+57 310 473 6784</a>.
+        </p>
+        <form class="form" name="contact-form" onsubmit="return handleSubmit(event)">
+          <div class="grid-2">
+            <label>
+              <span>Nombre</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span>Correo</span>
+              <input type="email" name="email" required />
+            </label>
+          </div>
+          <label>
+            <span>Mensaje</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn btn--primary" type="submit">Enviar</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Armando Mestra Alean · Hecho con HTML, CSS y JS</p>
+      <a href="#home" class="to-top" aria-label="Volver arriba">↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
